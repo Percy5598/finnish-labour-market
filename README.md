@@ -1,4 +1,4 @@
-# Real Options Lab
+# Real Options Analysis
 
 Hands-on Python implementations and Jupyter notebooks for **Real Options Analysis (ROA)**—valuing managerial flexibility in capital investments under uncertainty.
 
