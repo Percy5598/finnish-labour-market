@@ -1,29 +1,55 @@
-# Real Options Analysis
+# Finnish Labour Market Analysis (2013–2026)
 
-Hands-on Python implementations and Jupyter notebooks for **Real Options Analysis (ROA)**—valuing managerial flexibility in capital investments under uncertainty.
+## Overview
 
-## Core Identity
+This project explores the Finnish labour market using publicly available data from Statistics Finland.
 
-$$\text{Expanded NPV} = \text{Static NPV} + \text{Real Option Value}$$
+The objective is to identify employment trends, unemployment patterns, and changes in labour demand through exploratory data analysis (EDA) and professional data visualizations.
 
-## Valuation Approaches Covered
+## Objectives
 
-1. **Binomial Lattice (`src/binomial.py`)** — Discrete-time risk-neutral tree supporting European and American (early-exercise) deferral, expansion, and abandonment options.
-2. **Continuous-Time & PDE (`src/pde_bs.py`)** — Closed-form Black-Scholes benchmark and finite-difference PDE solver for early-exercise boundaries.
-3. **Monte Carlo & Longstaff-Schwartz (`src/monte_carlo.py`)** — Path simulation with least-squares regression (LSM) for optimal early-exercise policies.
-4. **Marketed Asset Disclaimer (`src/mad.py`)** — Treating the base-case PV of project cash flows as a twin asset to estimate volatility and run sensitivity matrices.
+- Analyse employment and unemployment trends in Finland.
+- Examine changes in job vacancies over time.
+- Explore labour demand across industries and regions.
+- Investigate the relationship between unemployment and job vacancies.
+- Communicate findings through clear and informative visualizations.
 
-## Repository Structure
+## Data Sources
+
+- [Statistics Finland – Labour Force Statistics](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__tyti/)
+- [Statistics Finland – Job Vacancy Statistics](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__atp/)
+
+## Tools and Technologies
+
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Plotly
+- Jupyter Notebook
+
+## Project Structure
 
 ```text
-real-options-lab/
-├── README.md
-├── requirements.txt
+finland-labour-market/
+├── data/
+│   ├── raw/
+│   └── processed/
+├── notebooks/
+├── reports/
+│   └── figures/
 ├── src/
-│   ├── project.py        # Shared project parameters and static NPV
-│   ├── binomial.py       # Binomial lattice valuation
-│   ├── pde_bs.py         # Black-Scholes & PDE methods
-│   ├── monte_carlo.py    # Monte Carlo & LSM simulation
-│   └── mad.py            # MAD workflow & sensitivity analysis
-├── notebooks/            # Interactive walkthroughs, plots, and comparisons
-└── tests/                # Convergence and sanity checks
+├── requirements.txt
+└── README.md
+```
+
+## Project Status
+
+Currently in development.
+
+## Expected Output
+
+An exploratory analysis report featuring statistical summaries, interactive visualizations, and insights into the Finnish labour market.
+
+## Author
+
+Prashant Shrestha
