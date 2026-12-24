@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 # Find the project root regardless of the current working directory
@@ -21,6 +20,9 @@ DATA_DIR = PROJECT_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
 PROCESSED_DATA_DIR = DATA_DIR / "processed"
 
+# Raw dataset paths
 DATA_PATH = RAW_DATA_DIR / "job_vacancies.csv"
+UNEMPLOYMENT_DATA_PATH = RAW_DATA_DIR / "unemployment_rate.csv"
 
+# Create processed data directory if it does not exist
 PROCESSED_DATA_DIR.mkdir(parents=True, exist_ok=True)
