@@ -2,54 +2,45 @@
 
 ## Overview
 
-This project explores the Finnish labour market using publicly available data from Statistics Finland.
+An exploratory analysis of the Finnish labour market using quarterly data from Statistics Finland. The project examines job vacancy trends, unemployment, seasonal patterns, and changes in labour demand between 2013 and 2026.
 
-The objective is to identify employment trends, unemployment patterns, and changes in labour demand through exploratory data analysis (EDA) and professional data visualizations.
+## Analysis
 
-## Objectives
-
-- Analyse employment and unemployment trends in Finland.
-- Examine changes in job vacancies over time.
-- Explore labour demand across industries and regions.
-- Investigate the relationship between unemployment and job vacancies.
-- Communicate findings through clear and informative visualizations.
+- Job vacancy and unemployment trends.
+- Comparison of different vacancy categories.
+- Quarterly seasonal patterns and STL decomposition.
+- Year-over-year changes in job vacancies.
+- Comparisons across economic periods.
+- Relationship between job vacancies and unemployment.
 
 ## Data Sources
 
-- [Statistics Finland – Labour Force Statistics](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__tyti/)
 - [Statistics Finland – Job Vacancy Statistics](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__atp/)
+- [Statistics Finland – Labour Force Statistics](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__tyti/)
 
-## Tools and Technologies
+## Tools
 
-- Python
-- Pandas and NumPy
-- Matplotlib and Seaborn
-- Plotly
-- Jupyter Notebook
+Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, and Jupyter Notebook.
 
 ## Project Structure
 
 ```text
-finland-labour-market/
+finnish-labour-market/
 ├── data/
-│   ├── raw/
-│   └── processed/
+│   └── raw/
+│       ├── job_vacancies.csv
+│       └── unemployment_rate.csv
 ├── notebooks/
-├── reports/
-│   └── figures/
+│   └── 01_exploratory_data_analysis.ipynb
 ├── src/
-├── requirements.txt
-└── README.md
+│   └── config.py
+├── .gitignore
+├── README.md
+└── requirements.txt
 ```
-
-## Project Status
-
-Currently in development.
-
-## Expected Output
-
-An exploratory analysis report featuring statistical summaries, interactive visualizations, and insights into the Finnish labour market.
 
 ## Author
 
-Prashant Shrestha
+**Prashant Shrestha**
+
+[GitHub](https://github.com/Percy5598) | [Portfolio](https://prashantshrestha1998.com.np) | [LinkedIn](https://www.linkedin.com/in/shrestha-prashant/)
